@@ -21,7 +21,7 @@
 
 - **[AI-Driven Vendor Triage](https://github.com/shahdayman52/AI-Driven-Vendor-Triage-Architecture-PoC)**: AI ticket triage with n8n and Google Gemini, human-in-the-loop routing and a dead letter queue.
 - **[Project Sentinel: FX Hedging Agent](https://github.com/shahdayman52/Financial-Agent-Architecture)**: autonomous AI agent architecture with LangChain, tool-chaining, self-checks and human approval.
-- **MindMed: Mental Health Mobile App** ([Flutter app](https://github.com/shahdayman52/MindMed) · [Node.js backend](https://github.com/shahdayman52/MindMed-BackEnd)): graduation project. A full-stack mobile app with a chatbot, journaling, mood tracking, streaks and personalized insights, backed by a Node.js API with JWT auth and a sentiment-analysis service.
+- **[MindMed: Mental Health Mobile App](https://github.com/shahdayman52/MindMed)** ([backend](https://github.com/shahdayman52/MindMed-BackEnd)): graduation project. A full-stack mobile app with a chatbot, journaling, mood tracking, streaks and personalized insights, backed by a Node.js API with JWT auth and a sentiment-analysis service.
 - **[Resilient n8n Architecture](https://github.com/shahdayman52/Resilient-n8n-Architecture-for-Stalled-Workflows)**: redesigned a crashed n8n deployment with Queue Mode, Redis workers and a PostgreSQL dead letter queue.
 
 ## 📫 Get in touch
