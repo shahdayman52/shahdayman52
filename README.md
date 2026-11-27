@@ -3,8 +3,7 @@
 **Backend-focused Software Engineer** based in Alexandria, Egypt. I build secure, scalable web applications end to end: RESTful APIs and microservices, solid data layers, React front-ends, and AI-powered automation.
 
 - 🏢 Software Engineer in the **Raya Integrations RTU Program**, building Spring Boot + React services
-- 🚚 Previously at **HNDL**, building NestJS/PostgreSQL APIs with RBAC and Playwright end-to-end tests for a fleet management platform
-- 🎓 B.Sc. Computer Science & AI, Pharos University (GPA 3.85/4.0, Excellent with Honors)
+- 🎓 B.Sc. Computer Science & AI. 
 
 ## 🛠️ Tech stack
 
